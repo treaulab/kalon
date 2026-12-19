@@ -4,7 +4,9 @@ version = "0.1.0"
 description = "Kalon, an early-stage Python project."
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "litellm>=1.106.4",
+]
 
 [project.scripts]
 kalon = "kalon.cli:main"
